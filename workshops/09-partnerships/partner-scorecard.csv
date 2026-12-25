@@ -1,0 +1,10 @@
+partner,type,hypothesis,overlap,alignment,incentive,capability,sponsor,effort_risk,weighted_score,notes
+WEIGHTS,,,0.25,0.20,0.20,0.15,0.10,0.10,,Weights must sum to 1.0
+EXAMPLE Shipyard CI,technology/integration,Auto-rollback flags on failed deploys; 34% of Team customers use it,5,4,4,4,3,4,4.15,Has marketplace and deploy webhooks
+EXAMPLE Northstar Studio,agency/SI,Implements Keelson in e-commerce client projects,3,4,5,3,4,5,3.90,4 shared customers already; next partnership
+EXAMPLE Cloud marketplace,channel/marketplace,Procurement shortcut for banks,2,3,2,5,1,2,2.55,Revisit when enterprise deals stall in procurement
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,

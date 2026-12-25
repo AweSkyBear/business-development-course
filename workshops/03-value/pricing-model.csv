@@ -1,0 +1,7 @@
+tier,for_persona,value_metric,list_price_per_unit_usd,billing,typical_units,included_limits,fences_key_features,support,annual_prepay_discount_pct,max_rep_discount_pct,notes
+EXAMPLE Free,Individuals and side projects,seat,0,monthly,3,"Up to 5 seats; 50,000 client MAU","Flags, kill switch, open-source SDKs",Community,0,0,Natural limit at 5 seats pushes serious teams to Team
+EXAMPLE Team,Teams shipping weekly (10-50 engineers),seat,20,monthly or annual,25,"Unlimited seats; 1M client MAU; 3 environments","Percentage rollouts, targeting, integrations","Email, next business day",17,20,Default tier; most buying decisions land here
+EXAMPLE Enterprise,Organisations with security and compliance needs,seat,40,annual only,150,"50-seat minimum; custom MAU","SSO (SAML), SCIM, audit log export, custom roles, 99.95% SLA","Named contact, 4h critical response",0,30,"Published ""from"" price; above 30% discount needs finance approval"
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,

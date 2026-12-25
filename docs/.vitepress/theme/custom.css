@@ -1,0 +1,26 @@
+:root {
+  --vp-c-brand-1: #0f766e;
+  --vp-c-brand-2: #0d9488;
+  --vp-c-brand-3: #14b8a6;
+  --vp-c-brand-soft: rgba(13, 148, 136, 0.12);
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #0f766e 20%, #f59e0b);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #14b8a6 50%, #f59e0b 50%);
+  --vp-home-hero-image-filter: blur(56px);
+}
+.dark {
+  --vp-c-brand-1: #5eead4;
+  --vp-c-brand-2: #2dd4bf;
+  --vp-c-brand-3: #14b8a6;
+  --vp-c-brand-soft: rgba(45, 212, 191, 0.16);
+}
+
+/* Key takeaways list */
+.takeaways + ul li::marker {
+  content: '✔  ';
+  color: var(--vp-c-success-1);
+}
+
+.vp-doc table {
+  font-size: 14px;
+}

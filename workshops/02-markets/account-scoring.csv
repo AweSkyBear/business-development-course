@@ -1,0 +1,5 @@
+account,industry,frontend_engineers,fe_size_pts,stack_pts,deploy_pts,industry_pts,trigger_pts,total_score,tier,evidence,next_action
+EXAMPLE Contoso Retail,E-commerce,85,2,2,2,2,2,20,A,"Next.js on careers page; 12 open FE roles; blog post on checkout incident",AE personal email to VP Eng
+EXAMPLE Proseware,B2B SaaS,30,2,2,2,2,1,18,A,"Vue in job posts; hiring 3 frontend engineers; deploys daily per eng blog",SE-written technical email to platform lead
+EXAMPLE Tailspin Games,Gaming,12,1,1,1,1,1,10,B,"Unity plus web portal; hiring 2 web developers; no incident seen",Add to light sequence
+EXAMPLE Litware Studio,Agency,6,1,1,1,0,0,7,C,"Agency building client sites; mixed stacks",Leave to self-serve

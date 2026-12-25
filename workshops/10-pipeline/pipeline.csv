@@ -1,0 +1,16 @@
+deal_id,account,deal_name,type,stage,amount_usd_annual,probability,created_date,close_date,last_activity_date,owner,source,loss_reason,next_step
+EXAMPLE-01,Acme Logistics,Acme Logistics - Enterprise - New - 2027Q1,New,Negotiation,48000,80,2026-11-04,2027-03-28,2027-03-08,Ana,outbound,,Legal redlines call 2027-03-12
+EXAMPLE-02,Contoso Retail,Contoso Retail - Enterprise - New - 2027Q1,New,Proposal,36000,60,2026-12-01,2027-03-31,2027-03-05,Ben,partner,,Proposal review with VP 2027-03-14
+EXAMPLE-03,Northwind Health,Northwind Health - Team - New - 2027Q1,New,Solution / POC,14400,40,2027-01-10,2027-03-30,2027-03-09,Ana,PQL,,POC readout 2027-03-17
+EXAMPLE-04,Fabrikam Bank,Fabrikam Bank - Enterprise - New - 2027Q1,New,Discovery,96000,20,2027-01-20,2027-03-31,2027-02-28,Ben,inbound,,Security questionnaire due 2027-03-20
+EXAMPLE-05,Tailspin Toys,Tailspin Toys - Team - New - 2027Q1,New,Closed won,12000,100,2026-11-15,2027-01-20,2027-01-20,Ana,PQL,,
+EXAMPLE-06,Wingtip Analytics,Wingtip Analytics - Enterprise - New - 2027Q1,New,Closed won,24000,100,2026-10-20,2027-02-10,2027-02-10,Ben,outbound,,
+EXAMPLE-07,Litware,Litware - Enterprise - New - 2027Q1,New,Closed lost,30000,0,2026-10-01,2027-02-15,2027-02-15,Ana,outbound,competitor,
+EXAMPLE-08,Adventure Works,Adventure Works - Team - New - 2027Q2,New,Qualified,18000,10,2027-02-25,2027-05-15,2027-03-07,Ben,outbound,,Discovery call with platform lead 2027-03-13
+EXAMPLE-09,Contoso Retail Inc.,Contoso expansion,Expansion,Discovery,12000,20,2027-02-01,2027-04-30,2027-02-03,Ana,,,
+EXAMPLE-10,Proseware,Proseware - Team - New - 2027Q1,New,Proposal,2400,60,2026-12-10,2027-03-20,2027-03-01,Ben,partner,,Waiting on budget sign-off
+EXAMPLE-11,Blue Yonder Airlines,Blue Yonder Airlines - Enterprise - New - 2027Q1,New,Negotiation,60000,80,2026-09-15,2027-02-28,2027-01-25,Ana,inbound,,
+EXAMPLE-12,Woodgrove Bank,Woodgrove Bank - Enterprise - New - 2027Q1,New,Closed won,42000,100,2026-11-01,2027-03-03,2027-03-03,Ben,partner,,
+EXAMPLE-13,Lucerne Publishing,Lucerne Publishing - Team - New - 2027Q1,New,Closed lost,15000,0,2026-12-05,2027-03-01,2027-03-01,Ana,inbound,no decision,
+EXAMPLE-14,Coho Winery,Coho Winery - Team - New - 2027Q2,New,Solution / POC,21600,60,2027-01-05,2027-04-15,2027-03-06,Ben,PQL,,POC kickoff 2027-03-11
+EXAMPLE-15,Trey Research,Trey Research - Team - New - 2027Q2,New,Qualified,9600,10,2027-03-02,2027-06-30,2027-03-04,Ana,event,,Second meeting 2027-03-16

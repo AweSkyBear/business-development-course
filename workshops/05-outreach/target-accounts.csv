@@ -1,0 +1,4 @@
+company,website,segment,employees,why_it_fits,first_signal_and_date,tier,first_contact_name_and_title,variant,date_first_touch,reply_outcome,meeting_booked,notes
+EXAMPLE Contoso Retail,contoso.example,E-commerce,1200,45 frontend engineers on React/Next.js; checkout is core revenue,Job post: move from fortnightly to daily releases (2026-12),A,Priya N. - Engineering Manager Web Checkout,A-rollback,2026-12-12,positive,yes,Platform engineer Tom R. joined thread
+EXAMPLE Acme Logistics,acme-logistics.example,Logistics SaaS,600,Customer portal in React; 20 FE engineers; SOC 2 in progress,Free Keelson workspace became a PQL (2026-12),A,Lead frontend engineer (active user),PQL-help,2026-12-08,positive,yes,Asked about SSO and audit logs
+EXAMPLE Fabrikam Bank,fabrikam.example,Banking,9000,Large web banking team; regulated releases,New VP Engineering announced (2026-10),B,Head of Web Platform,A-rollback,2026-12-14,no reply,no,Try warm intro via advisor

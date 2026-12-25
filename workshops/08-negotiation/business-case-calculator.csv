@@ -1,0 +1,24 @@
+section,item,value,unit,source_or_formula,notes
+input,hourly_cost,90,USD per hour,EXAMPLE: customer finance rule of thumb,Fully loaded engineering cost
+input,toggle_maintenance_hours,540,hours per year,EXAMPLE: platform team estimate (0.3 FTE),Hard saving if in-house tool is retired
+input,rollbacks_per_month,8,count,EXAMPLE: deploy log,
+input,hours_per_rollback,2,engineer-hours,EXAMPLE: incident reviews (40 min x 3 people),
+input,rollback_time_saved_pct,0.9,ratio,EXAMPLE: POC timed drill,Conservative: rollback in seconds vs 40 min
+input,incidents_per_year,8,count,EXAMPLE: incident log,
+input,cost_per_incident,12000,USD,EXAMPLE: finance + support estimate,Engineering time + SLA credits + lost orders
+input,incidents_avoided_pct,0.25,ratio,EXAMPLE: conservative assumption,State it as an assumption
+input,seats,80,seats,EXAMPLE: order form,
+input,price_per_seat_month,35,USD,EXAMPLE: Enterprise list price,
+input,implementation_hours,120,hours,EXAMPLE: technical proposal estimate,Customer-side effort
+benefit,benefit_toggle_maintenance,48600,USD per year,= toggle_maintenance_hours * hourly_cost,
+benefit,benefit_rollbacks,15552,USD per year,= rollbacks_per_month * 12 * hours_per_rollback * rollback_time_saved_pct * hourly_cost,Lesson rounds hours to 173 giving 15570
+benefit,benefit_incidents,24000,USD per year,= incidents_per_year * cost_per_incident * incidents_avoided_pct,
+benefit,total_annual_benefit,88152,USD per year,sum of benefit rows,
+cost,license_cost_year1,33600,USD,= seats * price_per_seat_month * 12,
+cost,implementation_cost,10800,USD,= implementation_hours * hourly_cost,
+cost,total_cost_year1,44400,USD,= license_cost_year1 + implementation_cost,
+result,net_benefit_year1,43752,USD,= total_annual_benefit - total_cost_year1,
+result,roi_year1,0.99,ratio,= net_benefit_year1 / total_cost_year1,Present as about 99%
+result,payback_months,6.0,months,= total_cost_year1 / (total_annual_benefit / 12),Present as about 6 months
+result,sensitivity_half_benefit,44076,USD per year,= total_annual_benefit * 0.5,Compare with total_cost_year1
+result,net_benefit_year2,54552,USD per year,= total_annual_benefit - license_cost_year1,No implementation cost in year 2
